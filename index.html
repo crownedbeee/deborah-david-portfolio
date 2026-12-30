@@ -1226,6 +1226,7 @@ html.hero-go .hero2 .btns{animation:hgUp .85s var(--ease) .85s both;}
 @media (hover:hover){.rp .rsoc a:hover{transform:translateY(-4px);}}
 @media (max-width:859px){.rp .hire .txt{max-width:none;} .rp .hire .hrk{position:relative;right:auto;width:44%;margin:24px auto 8px;} .rp .rsoc{grid-template-columns:1fr;}}
 .rp .tries .duo img{width:100%;height:auto;} .rp .tries .duo h3{margin-top:24px;font-size:clamp(18px,1.8vw,24px);line-height:1.3;} .rp .tries .duo p{margin-top:8px;font-size:clamp(15px,1.3vw,18px);line-height:1.5;} .rp .tries .keep{margin-top:clamp(32px,4vw,56px);color:#fff;font-weight:800;font-size:clamp(28px,3.2vw,44px);line-height:1.2;}
+.rp .rbox{background:var(--dk);color:#fff;border-radius:20px!important;padding:clamp(20px,2.4vw,32px);} .rp .rbox b{margin-top:0;} .rp .rbox span{display:flex;gap:12px;margin-top:16px;} .rp .rsoc .rbox a{background:#1d3a6b;border-radius:12px!important;padding:12px 20px;min-height:48px;display:inline-flex;align-items:center;font-weight:800;font-size:16px;color:#fff;}
 /* /rp-css */
 </style>
 <style>/* hi, I'm in black on honey */
@@ -1970,7 +1971,7 @@ function csRocketPals(){
     <section class="hire mint lt"><div class="w"><div class="txt"><h2 class="rv">Have an idea?<br>Let's make it real.</h2><p class="rv">I design apps, websites and games that people understand, then I bring them to life with AI.</p></div>
       <div class="hrk">${rpArt('rocket-coral', 490, 600, 'fl')}</div>
       <a class="go" href="/contact">Say hello</a>
-      <div class="rsoc">${[['Instagram', '@crowned_beee', 'https://www.instagram.com/crowned_beee/'], ['X', '@crowned_beee', 'https://x.com/crowned_beee']].map(([a, b, u]) => `<a href="${u}" target="_blank" rel="noopener"><span>${a}</span><b>${b}</b></a>`).join('')}</div></div></section>
+      <div class="rsoc"><div class="rbox"><b>@crowned_beee</b><span><a href="https://www.instagram.com/crowned_beee/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/crowned_beee" target="_blank" rel="noopener">X</a></span></div><div class="rbox"><b>@less.is.bee</b><span><a href="https://www.tiktok.com/@less.is.bee" target="_blank" rel="noopener">TikTok</a></span></div></div></div></section>
   </article>
   ${nextLink('humstage')}`;
 }
