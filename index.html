@@ -1179,7 +1179,7 @@ const IMG = {
 };
 
 /* Rocket Pals pictures live in /img/rocket-pals */
-Object.assign(IMG, Object.fromEntries([["rpPanel", "panel"], ["rpLand", "landing"], ["rpHome", "home"], ["rpDrag", "drag-rocket"], ["rpBurst", "meteor-burst"], ["rpTrace", "trace"], ["rpSay", "say-it"], ["rpPaint", "paint"], ["rpGrown", "grown-up"], ["rpParent", "parent"]].map(([k, f]) => [k, `/img/rocket-pals/${f}.webp`])));
+Object.assign(IMG, Object.fromEntries([["rpPanel", "panel"], ["rpLand", "landing"], ["rpHome", "home"], ["rpDrag", "drag-rocket"], ["rpBurst", "meteor-burst"], ["rpTrace", "trace"], ["rpSay", "say-it"], ["rpPaint", "paint"], ["rpGrown", "grown-up"], ["rpParent", "parent"], ["rpWall", "galaxy-of-screens"], ["rpPaints", "paintings"], ["rpDevices", "devices"], ["rpLaunch", "launch-pad"], ["rpTreasure", "treasure"], ["rpGalaxy", "galaxy"], ["rpTry1", "first-try"], ["rpTry2", "second-try"]].map(([k, f]) => [k, `/img/rocket-pals/${f}.webp`])));
 
 const PROJECTS = {
   rocketpals: {
@@ -1723,58 +1723,82 @@ function csIndic8(){
 const rpPhone = (k, alt, cap) => ({ src: IMG[k], w: 600, h: 1298, phone: 1, alt, cap });
 function csRocketPals(){
   const d = PROJECTS.rocketpals;
+  const wide = (k, h, alt, cap) => shots([{ src: IMG[k], w: 1400, h, alt, cap }]);
   return `
   <article>
-    ${csHead(d, '04', [["My role", "Game and product designer"], ["Built with", "Figma, then AI, directed by me"], ["Platform", "Phone and tablet"], ["Year", "2026, live"]],
+    ${csHead(d, '04', [["My role", "Game and product designer"], ["Built with", "Figma, then AI, directed by me"], ["Platform", "Phone, tablet and laptop"], ["Year", "2026, live"]],
       devices(IMG[d.desktop], IMG[d.mobile], d.desktopAlt, d.mobileAlt, d.bar, d.mobile))}
 
-    ${block("The problem", "What needed <em>solving</em>", `<div class="prose"><p class="pull">${esc(d.problem)}</p>
-      <p style="margin-top:22px">So I gave myself one question: how do you make practice feel like play? A 3 year old can't read the instructions, a 3 year old and an 8 year old are worlds apart, and parents are careful with screens, as they should be.</p></div>`)}
+    ${block("The problem", "School closed. <em>The TV didn't.</em>", `<div class="prose"><p class="pull">My niece is 3. She is just learning her ABCs and her 1, 2, 3s. Then school closed for Christmas, and I could already see where her days would go.</p>
+      <p style="margin-top:22px">Weeks of cartoons. And by January, the letters she had only just learnt could be gone. I didn't want to take the screen away from her. I wanted to change what was on it.</p>
+      <p>So I asked myself one question. What if practising her letters was the best part of her day?</p></div>`)}
 
-    ${block("Who it's for", "Two people <em>I kept in mind</em>", `<div class="cards">
-          <div class="card"><div class="t">The little astronaut</div><div class="s">Three years old, can't read yet, loves to drag things around a tablet and knows exactly when something is boring.</div><div class="q">Needs: a voice to follow and one simple move</div></div>
-          <div class="card"><div class="t">The careful parent</div><div class="s">Wants screen time to count for something, and wants to know who can reach their child. The answer has to be nobody.</div><div class="q">Needs: control, and proof it is safe</div></div></div>`)}
-
-    ${block("My role", "What <em>I owned</em>", `<div class="prose"><p>${esc(d.roleText)}</p></div>`)}
-
-    ${block("How I approached it", "Practice that <em>feels like play</em>", steps([
-      ["Give practice a purpose", "Letters and numbers are the fuel. Every round moves the rocket closer to the next planet, so there is a reason to come back tomorrow."],
-      ["Say it, show it, never only write it", "Every instruction is spoken and shown with a picture, so a child who can't read is never stuck."],
-      ["Make mistakes safe", "A wrong answer never ends the game or takes anything away. They see it, then try the same one again."],
-      ["Design it, then let a child break it", "I built it, tried it and gave it to my niece. What we saw changed more than any sketch did."]
-    ]))}
+    ${block("What made it hard", "My player <em>is 3</em>", `<div class="cards">
+          <div class="card"><div class="t">She can't read</div><div class="s">So no button, menu or instruction can depend on words.</div></div>
+          <div class="card"><div class="t">She won't wait</div><div class="s">One dull moment and she is back to the cartoons.</div></div>
+          <div class="card"><div class="t">She will get it wrong</div><div class="s">And one sad sound could be enough to make her stop.</div></div>
+          <div class="card"><div class="t">Her family must trust it</div><div class="s">No ads, no strangers, nothing they would regret.</div></div></div>`)}
 
     <section class="wrap block" id="cs-design">
-      <div class="rv" style="max-width:760px"><span class="lbl">The design</span><h2>Key screens and <em>why they work</em></h2></div>
+      <div class="rv" style="max-width:760px"><span class="lbl">The story</span><h2>From a wrong first try to <em>a whole galaxy</em></h2></div>
       <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">See it move</span><h3>Forty-eight seconds of play</h3>
-          <p>Turn the sound on to hear the voice that guides every game. The voice was made with ElevenLabs (elevenlabs.io).</p></div>
-        <div class="shots rv"><figure class="shot" style="flex:1 1 0"><video controls playsinline preload="none" poster="/img/rocket-pals/gameplay-poster.webp" width="1280" height="720" style="width:100%;height:auto;display:block;border-radius:14px" aria-label="A video of Rocket Pals being played"><source src="/img/rocket-pals/gameplay.mp4" type="video/mp4"></video></figure></div>
+        <div class="cs-copy rv"><span class="lbl">The first tries</span><h3>I got it wrong. Twice.</h3>
+          ${anns(["The first one felt like a test. It asked a question and moved on, so there was no reason to come back tomorrow.", "The second one shouted. Heavy text and bright purple fought with the learning.", "But one thing was worth keeping. The rocket."])}</div>
+        ${shots([{ src: IMG.rpTry1, w: 600, h: 1217, alt: "The first version, a dark purple map with planets", cap: "It felt like a test." }, { src: IMG.rpTry2, w: 600, h: 1217, alt: "The second version, bright purple with a rocket and heavy text", cap: "It shouted." }], 1)}
       </div>
       <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">The games</span><h3>She wanted to drag, not tap</h3>
-          ${anns(["The first version was all tapping. It worked, but dragging was the part my niece enjoyed.", "Now she drags the rocket to the right letter, number or meteor. A tap still works for anyone who prefers it.", "When the answer is right the meteor bursts, and the next one waits for the voice to finish."])}</div>
-        ${shots([rpPhone("rpDrag", "A child drags the rocket to the meteor that makes three", "Drag the rocket."), rpPhone("rpBurst", "The meteor bursts and shows two plus one makes three", "It bursts.")], 1)}
+        <div class="cs-copy rv"><span class="lbl">The idea</span><h3>Then I asked what a rocket needs. Fuel.</h3>
+          <p>Every letter she finds and every sum she solves fills the tank. A full tank takes her to a new world. She isn't doing homework. She is flying a rocket.</p></div>
+        ${shots([rpPhone("rpLaunch", "The launch pad with the rocket and its fuel tank more than half full", "The tank fills up."), rpPhone("rpGalaxy", "The galaxy map with three worlds", "She flies somewhere new."), rpPhone("rpTreasure", "An open treasure chest and the words Level complete", "She opens the treasure.")], "trio")}
       </div>
       <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">Beyond games</span><h3>Learning is not only games</h3>
-          <p>Some of the best practice isn't a game at all. She can trace letters and numbers, say her first words along with a pal, or just paint.</p></div>
+        <div class="cs-copy rv"><span class="lbl">Then it grew</span><h3>One game became a galaxy</h3>
+          <p>148 screens, 12 ways to play and three worlds to unlock. Six of the games come back later with a harder level, so there are 18 cards on her home screen, sorted from easy to hard.</p></div>
+        ${wide("rpWall", 700, "A wall of dozens of Rocket Pals screens")}
+        <div class="cards" style="margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">${[["Colour your galaxy", "69 pictures to paint"], ["Say it with me", "Sounds first, then real words"], ["Letters", "Trace all of A to Z"], ["Numbers", "Trace 1 to 20"], ["Count", "Every coin counts out loud"], ["Find the pal", "Look closely, find the match"], ["Asteroid Catch", "Fly to the right letter"], ["Star Builder", "Finish the word"], ["Fuel Pump Maths", "Add coins to fill the tank"], ["Meteor Blaster", "Solve it and watch it burst"], ["Shadow Match", "Whose shadow is this?"], ["Meteor Match", "Find the hidden twins"]].map(([a, b]) => `<div class="card"><div class="t">${a}</div><div class="s">${b}</div></div>`).join('')}</div>
+      </div>
+      <div class="cs-sec">
+        <div class="cs-copy rv"><span class="lbl">Colour your galaxy</span><h3>69 pictures. Any colour she likes.</h3>
+          <p>Animals, rockets, every letter and her numbers too. If she wants a green cat, she gets a green cat.</p></div>
+        ${wide("rpPaints", 708, "Rows of colourful painting pages: an owl, a castle, a boat, letters and numbers")}
+      </div>
+      <div class="cs-sec">
+        <div class="cs-copy rv"><span class="lbl">Beyond games</span><h3>Not everything has to be a game</h3>
+          <p>Her finger learns a letter by following the yellow dot. Then her pal says B, her pal says A, the letters slide together, and she says it out loud: BA.</p></div>
         ${shots([rpPhone("rpTrace", "Tracing the number four, one stroke at a time", "Trace."), rpPhone("rpSay", "The letters B and A joined into the sound BA", "Say."), rpPhone("rpPaint", "A colouring page with a painted rocket", "Paint.")], "trio")}
       </div>
       <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">For grown-ups</span><h3>Children play, but parents decide</h3>
-          ${anns(["Nobody plays until a parent or guardian says yes and sets a PIN.", "They choose the daily limit, hide a game that is too hard, and see what was practised this week.", "Four plain facts sit on the first page: no ads, no chat, no strangers, and everything stays on the device."])}</div>
-        ${shots([rpPhone("rpGrown", "The page where a parent or guardian agrees that a child can play", "Say yes first."), rpPhone("rpParent", "The Parent zone with time played, stars and skills this week", "See what was learned.")], 1)}
+        <div class="cs-copy rv"><span class="lbl">Making it easy</span><h3>She can play without reading a word</h3>
+          ${anns(["It talks to her. 204 recorded lines in one warm voice tell her what to do, once, and cheer when she does it.", "One move at a time. The whole rocket follows her finger, so it is easy for small hands.", "Mistakes are safe. No red cross, no timer and no lost stars. She just tries again.", "She is never lost. Back always goes back one step."])}</div>
+        <div class="shots rv"><figure class="shot" style="flex:1 1 0"><video controls playsinline preload="none" poster="/img/rocket-pals/gameplay-poster.webp" width="1280" height="720" style="width:100%;height:auto;display:block;border-radius:14px" aria-label="A video of Rocket Pals being played"><source src="/img/rocket-pals/gameplay.mp4" type="video/mp4"></video><figcaption>Turn the sound on to hear her guide. Voice made with ElevenLabs (elevenlabs.io).</figcaption></figure></div>
+      </div>
+      <div class="cs-sec">
+        <div class="cs-copy rv"><span class="lbl">The prototype</span><h3>Then it moved</h3>
+          <p>I connected the whole journey in Figma, with 740 places to tap across 148 screens. This is the real prototype, so go ahead and play with it.</p></div>
+        <div class="shots rv"><figure class="shot" style="flex:1 1 0"><iframe title="The Rocket Pals prototype in Figma" src="https://embed.figma.com/proto/hzwcYnOlvrxPcpsxTwxVH0/Rocket-Pals?node-id=101-6822&starting-point-node-id=101%3A6822&scaling=scale-down&content-scaling=fixed&hide-ui=1&device-frame=0&embed-host=deborahdavid" width="1280" height="860" loading="lazy" allowfullscreen style="width:100%;height:min(860px,150vw);display:block;border:0;border-radius:14px;background:#0A1A3A"></iframe><figcaption>Try Colour your galaxy, then the rocket. Or tap Say it with me, then BA.</figcaption></figure></div>
+      </div>
+      <div class="cs-sec">
+        <div class="cs-copy rv"><span class="lbl">Making it real</span><h3>But you can't hand a prototype to a 3-year-old</h3>
+          <p>So I made it real. It runs on a phone, a tablet or a laptop, it can be added to the home screen like any app, and it keeps working with no internet.</p></div>
+        ${wide("rpDevices", 680, "Rocket Pals on a laptop, a tablet and a phone")}
+      </div>
+      <div class="cs-sec">
+        <div class="cs-copy rv"><span class="lbl">The turning point</span><h3>Then my niece played it</h3>
+          ${anns(["My game asked her to tap. She loved to drag.", "So I changed how the whole game moves. Now she holds the rocket under her finger and flies it to the right answer herself.", "Tapping still works. But the rocket is in her hand now."])}</div>
+        ${shots([rpPhone("rpDrag", "A child drags the rocket to the meteor that makes three", "She flies it there."), rpPhone("rpBurst", "The meteor bursts and shows two plus one makes three", "It bursts.")], 1)}
+      </div>
+      <div class="cs-sec">
+        <div class="cs-copy rv"><span class="lbl">The grown-ups</span><h3>She flies the rocket. They hold the keys.</h3>
+          ${anns(["No child can play until a parent or guardian says yes and sets a PIN.", "They choose the daily limit, hide a game that is too hard for now, and see what she practised.", "No ads, no chat, no strangers, and everything stays on the device."])}</div>
+        ${shots([rpPhone("rpGrown", "The page where a parent or guardian agrees that a child can play", "They say yes first."), rpPhone("rpParent", "The Parent zone with time played, stars and skills this week", "They see what she is learning.")], 1)}
       </div>
     </section>
 
-    ${block("The product", "What it <em>does</em>", `<div class="cards">${d.features.map(([a, b]) => `<div class="card"><div class="t">${esc(a)}</div><div class="s">${esc(b)}</div></div>`).join('')}</div>`)}
+    ${block("What changed", "I kept playing it, so <em>I kept changing it</em>", `<div class="cards">${[["One warm voice", "It used to be the phone's own robot voice, and I hated it. Now every line is recorded."], ["One home for everyone", "I first split the games by age. Now everything is in one place, from easy to hard."], ["Said once", "Hearing the same instruction and the same praise every round wore thin. Now the voice explains once, and the praise changes."], ["Meteors that wait", "They used to rush past. Now they wait for her, then burst."]].map(([a, b]) => `<div class="card"><div class="t">${a}</div><div class="s">${b}</div></div>`).join('')}</div>`)}
 
-    ${block("What I learned", "What this project <em>taught me</em>", lessons([
-      ["Skill is not the same as age", "I first split the games by age. It was the wrong way to sort them. Now everything is open, marked Easy, Medium or Hard."],
-      ["Say it once", "Hearing the same instruction and the same praise every round wore thin. Now the voice explains once, and the praise changes."],
-      ["Check it on a real phone", "The colours were duller on my phone than on my laptop, and I hated the phone's built-in voice. I only found out by holding it in my hand."]
-    ]))}
+    ${block("My role", "What <em>I owned</em>", `<div class="prose"><p>${esc(d.roleText)}</p></div>`)}
+
+    ${block("Your turn", "Hand it to <em>a child you love</em>", `<div class="prose"><p class="pull">I wanted to save one little girl's holiday from the TV. Now there is a whole galaxy, and any child can fly in it.</p></div><div class="btns two" style="margin-top:26px"><a class="btn btn-y" href="${d.url}" target="_blank" rel="noopener">Play Rocket Pals</a></div>`)}
 
     ${nextLink('portfolio')}
   </article>`;
