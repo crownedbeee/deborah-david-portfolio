@@ -1091,6 +1091,137 @@ html.hero-go .hero2 .btns{animation:hgUp .85s var(--ease) .85s both;}
   .rv > h2.display,.rv > .display,.rv > .fit{clip-path:none!important;translate:none!important;}
   .rv > .script,.tk.rv .tk-n,.do-card.rv .tag{opacity:1!important;rotate:none!important;scale:none!important;translate:none!important;}
 }
+/* rp-css */
+/* ---------- Rocket Pals case study: its own world ---------- */
+@font-face{font-family:"Nunito";font-weight:200 1000;font-display:swap;src:url(/img/rocket-pals/nunito.woff2) format("woff2");}
+.rp{--n0:#050d24;--n1:#0b1c40;--n2:#1d3a6b;--sun:#ffc83d;--mint:#3fd9a0;--org:#ff9a3d;--cor:#ff6b6b;--dk:#0e2a4d;font-family:"Nunito",system-ui,sans-serif;color:#fff;background:var(--n0);overflow:hidden;}
+.rp section{position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,10vw,144px) 0;}
+.rp .w{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;padding:0 clamp(24px,6.3vw,88px);}
+.rp h1,.rp h2{font-family:inherit;font-weight:900;letter-spacing:-.018em;text-wrap:balance;text-transform:none;}
+.rp h1{font-size:14vw;line-height:1;text-align:center;white-space:nowrap;}
+.rp h2{font-size:clamp(44px,7.4vw,104px);line-height:1.02;max-width:12em;}
+.rp h2.md{font-size:clamp(40px,5.6vw,80px);line-height:1.06;}
+.rp h3{font-weight:800;font-size:clamp(20px,1.9vw,24px);line-height:1.3;}
+.rp p{font-weight:600;font-size:clamp(18px,1.75vw,26px);line-height:1.5;color:#c6d8f5;max-width:25em;text-wrap:pretty;}
+.rp h2 + p{margin-top:clamp(20px,2.4vw,32px);}
+.rp .sm{font-size:clamp(15px,1.3vw,18px);}
+.rp .sun{background:var(--sun);} .rp .mint{background:var(--mint);} .rp .org{background:var(--org);} .rp .cor{background:var(--cor);}
+.rp .sky0{background:linear-gradient(180deg,#050d24,#14305e);} .rp .sky1{background:var(--n0);} .rp .sky2{background:linear-gradient(180deg,#0b1c40,#1d3a6b);} .rp .sky3{background:linear-gradient(180deg,#1d3a6b,#0a1a3a);} .rp .sky4{background:linear-gradient(180deg,#0b1c40,#050d24);}
+.rp .lt,.rp .lt h2,.rp .lt h3,.rp .lt p{color:var(--dk);}
+.rp .stars{position:absolute;inset:0;z-index:0;pointer-events:none;}
+.rp .stars i{position:absolute;border-radius:50%!important;background:#fff;}
+.rp .two{display:grid;gap:clamp(48px,6vw,96px);align-items:center;}
+.rp .go{display:inline-flex;align-items:center;justify-content:center;min-height:64px;padding:0 40px;border-radius:20px!important;background:var(--sun);color:var(--dk);font-weight:800;font-size:20px;box-shadow:0 4px 0 #e0a21a;transition:transform .2s;}
+.rp .lt .go{background:var(--dk);color:#fff;box-shadow:0 4px 0 #071a33;}
+@media (hover:hover){.rp .go:hover{transform:translateY(-2px);}}
+.rp :focus-visible{outline:4px solid #fff;outline-offset:4px;border-radius:20px!important;}
+.rp .fl{animation:rpfl 7s ease-in-out infinite alternate;} .rp .fl.b{animation-duration:9s;animation-delay:-3s;} .rp .fl.c{animation-duration:8s;animation-delay:-5s;}
+@keyframes rpfl{from{translate:0 -10px;}to{translate:0 14px;}}
+/* phone */
+.rp .rph{container-type:inline-size;width:100%;}
+.rp .rph > div{padding:3.2cqw;border-radius:15cqw!important;background:#02060f;border:2px solid #4a5f86;}
+.rp .rph img{width:100%;border-radius:12cqw!important;}
+/* cover */
+.rp .cover{padding:clamp(24px,3vw,48px) 0 0;}
+.rp .cover .kids{position:relative;z-index:1;width:min(46vw,640px,max(300px,calc((100svh - 72px - 10vw)*.7)));margin:-3.2vw auto 0;}
+.rp .cover .kids img{width:100%;margin-bottom:-6%;}
+.rp .cover .pl{position:absolute;z-index:0;}
+.rp .cover .p1{left:8%;top:36%;width:19%;} .rp .cover .p2{right:8%;top:30%;width:17%;} .rp .cover .p3{right:4%;top:62%;width:9%;}
+.rp .cover .tag{position:absolute;z-index:3;left:clamp(24px,6.3vw,88px);bottom:clamp(40px,5vw,72px);width:24%;}
+.rp .cover .tag p{color:#fff;} .rp .cover .play{position:absolute;z-index:3;right:clamp(24px,6.3vw,88px);bottom:clamp(40px,5vw,72px);}
+/* fading letters */
+.rp .fade{display:flex;justify-content:space-between;margin-top:clamp(48px,6vw,88px);}
+.rp .fade b{font-weight:900;font-size:clamp(68px,18vw,264px);line-height:1;}
+/* she could say it */
+.rp .bub{position:relative;display:inline-block;background:#fff;color:var(--dk);font-weight:900;border-radius:32px!important;padding:clamp(12px,1.6vw,20px) clamp(24px,3vw,40px);font-size:clamp(36px,5vw,72px);line-height:1.1;}
+.rp .bub::after{content:"";position:absolute;left:18%;bottom:-20px;border:12px solid transparent;border-top-color:#fff;border-left-color:#fff;}
+.rp .say .girl{position:relative;width:min(72%,300px);margin:0 auto;padding-top:clamp(88px,9vw,120px);} .rp .say .girl img{width:100%;}
+.rp .say .girl .bub{position:absolute;left:38%;top:0;z-index:2;white-space:nowrap;}
+.rp .rocks{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,2vw,32px);margin-top:clamp(40px,5vw,72px);}
+.rp .rock{position:relative;display:block;aspect-ratio:1;} .rp .rock img{width:100%;height:100%;object-fit:contain;} .rp .rock b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;font-size:clamp(28px,6vw,88px);line-height:1;}
+/* question */
+.rp .ask{min-height:min(64vw,820px);display:flex;align-items:center;}
+.rp .ask .disc{position:absolute;z-index:0;right:-10%;top:-12%;width:52%;aspect-ratio:1;border-radius:50%!important;background:var(--org);}
+.rp .ask .rk{position:absolute;z-index:1;right:5%;top:16%;width:34%;rotate:24deg;} .rp .ask .w > *{max-width:62%;}
+/* hear */
+.rp .hear{position:relative;width:min(100%,460px);aspect-ratio:1;margin:0 auto;display:grid;place-items:center;}
+.rp .hear button{position:relative;z-index:2;width:62%;aspect-ratio:1;border-radius:50%!important;background:#fff;color:var(--dk);font-weight:900;font-size:clamp(120px,17vw,216px);line-height:1;display:grid;place-items:center;}
+.rp .hear i{position:absolute;inset:19%;border-radius:50%!important;border:4px solid #fff;opacity:0;} .rp .hear.on i{animation:rpring 1.4s ease-out;} .rp .hear.on i:nth-of-type(2){animation-delay:.25s;} .rp .hear.on i:nth-of-type(3){animation-delay:.5s;}
+@keyframes rpring{0%{scale:1;opacity:.9;}100%{scale:1.62;opacity:0;}}
+/* find */
+.rp .sky{position:relative;width:100%;aspect-ratio:16/9;margin-top:clamp(32px,4vw,56px);border-radius:32px!important;background:#142c57;overflow:hidden;user-select:none;-webkit-user-select:none;}
+.rp .sky .rock{position:absolute;width:19%;padding:0;transition:scale .5s,opacity .5s;} .rp .sky .rock b{font-size:clamp(28px,6.4vw,84px);}
+.rp .sky .rock.gone{scale:1.5;opacity:0;}
+.rp .sky .ship{position:absolute;left:50%;top:78%;width:13%;margin:-8% 0 0 -6.5%;cursor:grab;touch-action:none;z-index:3;} .rp .sky .ship img{width:100%;pointer-events:none;-webkit-user-drag:none;} .rp .sky .ship.home{transition:translate .7s cubic-bezier(.2,.7,.2,1);}
+.rp .sky .bit{pointer-events:none;position:absolute;width:7%;z-index:2;opacity:0;} .rp .sky .bit.on{animation:rpbit 1.3s ease-out;} @keyframes rpbit{0%{opacity:1;translate:0 0;}70%{opacity:1;}100%{opacity:0;translate:var(--x) var(--y);}}
+.rp .hint{margin-top:20px;font-weight:800;color:#fff;} .rp .lt .hint{color:var(--dk);}
+/* write */
+.rp .slate{width:min(100%,480px);margin:0 auto;border-radius:32px!important;background:#fff;padding:clamp(16px,2vw,32px);} .rp .slate svg{display:block;width:100%;height:auto;overflow:visible;} .rp .slate .dot{cursor:grab;touch-action:none;}
+/* say */
+.rp .ba{display:flex;align-items:center;gap:clamp(16px,3vw,40px);margin-top:clamp(32px,4vw,56px);} .rp .ba button{font-weight:900;font-size:clamp(80px,13vw,184px);line-height:1;transition:scale .25s;} .rp .ba button.on,.rp .cat button.on{scale:1.12;} .rp .ba svg{width:clamp(28px,4vw,56px);flex:none;}
+.rp .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,32px);max-width:640px;margin:0 auto;width:100%;} .rp .duo > :last-child{margin-top:18%;}
+.rp .cat{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px);margin-top:clamp(32px,4vw,56px);max-width:560px;} .rp .cat button{aspect-ratio:1;border-radius:32px!important;background:var(--dk);color:#fff;font-weight:900;font-size:clamp(56px,8.6vw,120px);line-height:1;transition:scale .25s;} .rp .cat button.a{background:#fff;color:var(--dk);}
+/* fuel */
+.rp .big{font-weight:900;font-size:clamp(120px,29vw,420px);line-height:.92;letter-spacing:-.03em;color:var(--dk);margin-left:-.03em;}
+.rp .org .can{position:absolute;z-index:1;right:4%;top:3%;width:25%;rotate:8deg;}
+.rp .row4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,24px);margin-top:clamp(48px,6vw,88px);} .rp .row4 h3,.rp .row3 h3{margin-top:20px;}
+.rp .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(48px,6vw,80px);} .rp .row3 .crop{aspect-ratio:9/15;overflow:hidden;}
+/* galaxy */
+.rp .wall{position:absolute;left:0;right:0;top:0;bottom:0;z-index:0;} .rp .wall img{width:100%;height:100%;object-fit:cover;} .rp .wall::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#050d24 22%,rgba(5,13,36,.1) 46%,rgba(5,13,36,.1) 62%,#050d24 84%);}
+.rp .grow .w{display:flex;flex-direction:column;justify-content:space-between;min-height:min(80vw,1040px);}
+.rp .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;} .rp .nums b{display:block;font-weight:900;font-size:clamp(56px,8vw,112px);line-height:1;color:var(--sun);}
+/* captain */
+.rp .cap{text-align:center;padding-bottom:0;} .rp .cap h2,.rp .cap p{margin-left:auto;margin-right:auto;}
+.rp .cast{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:center;max-width:1400px;margin:clamp(24px,3vw,40px) auto 0;padding:0 2% clamp(32px,5vw,72px);} .rp .cast img{flex:none;}
+.rp .hill{position:absolute;z-index:0;left:-20%;width:140%;bottom:-46vw;height:64vw;border-radius:50%!important;background:#1d3a6b;}
+/* paint */
+.rp .paint{padding-bottom:0;} .rp .paint .pics{display:block;width:100%;height:clamp(380px,50.6vw,900px);object-fit:cover;margin-top:clamp(40px,5vw,72px);}
+/* video */
+.rp video{width:100%;height:auto;display:block;border-radius:32px!important;margin-top:clamp(40px,5vw,72px);background:var(--dk);}
+.rp .frame{width:100%;border-radius:32px!important;margin-top:clamp(40px,5vw,72px);display:block;}
+/* the three devices share one ground line */
+.rp .real{padding-bottom:0;}
+.rp .stand{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:center;gap:2.6%;width:min(94%,1320px);margin:clamp(48px,7vw,104px) auto 0;}
+.rp .lap{width:58%;} .rp .lap .lid{margin:0 5.4%;padding:1.6% 1.6% 1.4%;background:#02060f;border:2px solid #4a5f86;border-bottom:0;border-radius:20px 20px 0 0!important;} .rp .lap img{width:100%;border-radius:6px!important;} .rp .lap .base{height:clamp(10px,1.7vw,22px);border-radius:4px 4px 20px 20px!important;background:linear-gradient(180deg,#c3cfe4,#7d8fb0);}
+.rp .tab{width:24.5%;padding:1.1%;background:#02060f;border:2px solid #4a5f86;border-radius:clamp(12px,2vw,28px)!important;} .rp .tab img{width:100%;border-radius:clamp(6px,1.2vw,16px)!important;} .rp .stand .rph{width:12%;}
+.rp .floor{position:relative;z-index:1;height:clamp(72px,9vw,136px);background:linear-gradient(180deg,#2a4f8c,#142c57);}
+.rp .floor::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:#4a74bd;}
+/* end */
+.rp .turn{padding-bottom:0;} .rp .turn .two{align-items:end;} .rp .turn .copy{padding-bottom:clamp(56px,8vw,120px);} .rp .turn .girl2{width:min(64%,340px);margin:0 auto -4%;display:block;} .rp .qr{width:200px;height:200px;background:#fff;border-radius:32px!important;padding:20px;margin-top:40px;} .rp .qr img{width:100%;height:100%;} .rp .turn .go{margin-top:32px;}
+.rp .end{text-align:center;} .rp .end h2{margin:0 auto;max-width:13em;} .rp .end img{width:clamp(120px,16vw,220px);margin:clamp(40px,5vw,64px) auto;rotate:30deg;} .rp .end p{margin:0 auto;} .rp .end p.y{text-wrap:balance;max-width:20em;color:var(--sun);font-weight:800;font-size:clamp(24px,3.2vw,44px);line-height:1.25;margin-top:32px;}
+@media (min-width:860px){
+  .rp .two{grid-template-columns:1fr 1fr;} .rp .two.l{grid-template-columns:1.25fr 1fr;} .rp .two h2{font-size:clamp(48px,6vw,88px);}
+  .rp .flip > :first-child{order:2;}
+  .rp .paint .hd{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:end;} .rp .paint .hd p{margin:0;}
+}
+@media (max-width:859px){
+  .rp h1{font-size:24vw;line-height:.94;white-space:normal;} .rp h1 span{display:block;}
+  .rp .cover .kids{width:min(88vw,520px);margin-top:20px;} .rp .cover .kids img{margin-bottom:0;}
+  .rp .cover .tag,.rp .cover .play{position:relative;left:auto;right:auto;bottom:auto;width:auto;padding:0 24px;text-align:center;} .rp .cover .tag{padding-top:32px;} .rp .cover .tag p{margin:0 auto;} .rp .cover .play{padding-top:24px;padding-bottom:56px;display:block;} .rp .go{display:flex;width:100%;}
+  .rp .cover .p1{left:-7%;top:27%;width:32%;} .rp .cover .p2{right:-8%;top:25%;width:31%;} .rp .cover .p3{right:2%;top:52%;width:17%;}
+  .rp .ask{display:block;padding-bottom:0;} .rp .ask .w > *{max-width:none;} .rp .ask .rk{position:relative;right:auto;top:auto;width:62%;margin:32px auto 24px;display:block;} .rp .ask .disc{top:auto;bottom:-24%;right:-20%;width:120%;}
+  .rp .sky{aspect-ratio:4/5;} .rp .sky .rock{width:32%;} .rp .sky .rock b{font-size:13vw;} .rp .sky .ship{width:23%;margin:-14% 0 0 -11.5%;} .rp .sky .bit{width:12%;}
+  .rp .org .can{position:relative;right:auto;top:auto;width:44%;margin:8px auto 0;display:block;} .rp .big{font-size:33vw;}
+  .rp .row4{grid-template-columns:1fr 1fr;row-gap:40px;} .rp .row3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-24px;margin-right:-24px;padding:0 24px;scrollbar-width:none;} .rp .row3::-webkit-scrollbar{display:none;} .rp .row3 > div{flex:0 0 76%;scroll-snap-align:center;}
+  .rp .grow .w{min-height:min(200vw,1080px);} .rp .hear{width:min(84%,400px);} .rp .nums{gap:16px;} .rp .nums p{font-size:16px;line-height:1.35;}
+  .rp .cast{flex-wrap:wrap;row-gap:0;} .rp .hill{bottom:-60vw;height:140vw;width:200%;left:-50%;}
+  .rp video,.rp .frame{border-radius:20px!important;}
+  .rp .stand{flex-wrap:wrap;gap:0 5%;width:100%;padding:0 20px;} .rp .lap{width:100%;} .rp .lap .lid{padding:2.4%;border-radius:16px 16px 0 0!important;} .rp .lap::after{content:"";display:block;height:4px;margin:0 -20px 48px;background:#4a74bd;} .rp .tab{width:54%;padding:2.4%;border-radius:20px!important;} .rp .stand .rph{width:28%;}
+  .rp .qr{display:none;} .rp .turn .copy{padding-bottom:0;}
+}
+@media (prefers-reduced-motion:reduce){.rp *,.rp *::before,.rp *::after{animation:none!important;transition:none!important;}}
+.rp .cast .k13{width:12.5%;} .rp .cast .k16{width:15.5%;margin:0 1.5%;} .rp .cast .k28{width:14.5%;margin:0 2%;}
+@media (max-width:859px){.rp .cast .k28{width:36%;margin:0 4% 12px;order:-1;} .rp .cast .k13{width:26%;} .rp .cast .k16{width:31%;margin:0 1%;}
+  .rp .org{display:flex;flex-direction:column;} .rp .org .can{order:1;width:44%;margin:32px auto 0;} .rp .org .w2{order:2;}
+  .rp .sky .rock[data-l="H"]{left:5%!important;top:7%!important;} .rp .sky .rock[data-l="Y"]{left:60%!important;top:4%!important;} .rp .sky .rock[data-l="A"]{left:62%!important;top:38%!important;} .rp .sky .rock[data-l="V"]{left:8%!important;top:42%!important;}}
+@media (min-width:600px) and (max-width:859px){
+  .rp .stand{flex-wrap:nowrap;gap:2.6%;width:94%;padding:0;} .rp .lap{width:58%;} .rp .lap .lid{padding:1.6%;} .rp .lap::after{display:none;} .rp .tab{width:24.5%;padding:1.1%;border-radius:14px!important;} .rp .stand .rph{width:12%;}
+  .rp .cast{flex-wrap:nowrap;} .rp .cast .k13{width:14%;} .rp .cast .k16{width:18%;} .rp .cast .k28{width:17%;margin:0 2%;order:0;} .rp .hill{bottom:-90vw;}
+  .rp .row3{display:grid;grid-template-columns:repeat(3,1fr);margin-left:0;margin-right:0;padding:0;overflow:visible;gap:24px;}
+  .rp .row4{grid-template-columns:repeat(4,1fr);} .rp .ask .rk{width:44%;} .rp .org .can{width:30%;}
+  .rp .sky{aspect-ratio:16/10;} .rp .sky .rock{width:22%;} .rp .sky .rock b{font-size:9vw;} .rp .sky .ship{width:15%;margin:-9% 0 0 -7.5%;}
+}
+/* /rp-css */
 </style>
 <style>/* hi, I'm in black on honey */
 html body .honey.hero2 .script.hi,html body .honey.ab-hero .ab-hero-foot .script{color:var(--ink)!important;}</style>
@@ -1720,88 +1851,157 @@ function csIndic8(){
 }
 
 /* ---------- CASE STUDY: ROCKET PALS ---------- */
-const rpPhone = (k, alt, cap) => ({ src: IMG[k], w: 600, h: 1298, phone: 1, alt, cap });
+const RPI = '/img/rocket-pals/';
+const rpArt = (n, w, h, c = '') => `<img class="${c}" src="${RPI}art/${n}.webp" width="${w}" height="${h}" alt="" loading="lazy" decoding="async">`;
+const rpPh = (n, alt) => `<div class="rph"><div><img src="${RPI}s-${n}.webp" width="600" height="1298" alt="${alt}" loading="lazy" decoding="async"></div></div>`;
+const rpStars = (n, s = 7) => { const r = () => (s = s * 16807 % 2147483647) / 2147483647; return `<div class="stars" aria-hidden="true">${Array.from({ length: n }, () => { const z = r() > .8 ? 4 : 2; return `<i style="left:${(r() * 100).toFixed(1)}%;top:${(r() * 100).toFixed(1)}%;width:${z}px;height:${z}px;opacity:${(.25 + r() * .6).toFixed(2)}"></i>`; }).join('')}</div>`; };
+const rpRock = (n, l) => `<span class="rock">${rpArt('asteroid-' + n, 360, 353)}<b>${l}</b></span>`;
+/* The letter A, stroke by stroke, the same way the game teaches it */
+const RPA = [[[130, 24], [36, 276]], [[130, 24], [224, 276]], [[78, 186], [182, 186]]];
 function csRocketPals(){
-  const d = PROJECTS.rocketpals;
-  const wide = (k, h, alt, cap) => shots([{ src: IMG[k], w: 1400, h, alt, cap }]);
+  const url = PROJECTS.rocketpals.url;
   return `
-  <article>
-    ${csHead(d, '04', [["My role", "Game and product designer"], ["Built with", "Figma, then AI, directed by me"], ["Platform", "Phone, tablet and laptop"], ["Year", "2026, live"]],
-      devices(IMG[d.desktop], IMG[d.mobile], d.desktopAlt, d.mobileAlt, d.bar, d.mobile))}
-
-    ${block("The problem", "School closed. <em>The TV didn't.</em>", `<div class="prose"><p class="pull">My niece is 3. She is just learning her ABCs and her 1, 2, 3s. Then school closed for Christmas, and I could already see where her days would go.</p>
-      <p style="margin-top:22px">Weeks of cartoons. And by January, the letters she had only just learnt could be gone. I didn't want to take the screen away from her. I wanted to change what was on it.</p>
-      <p>So I asked myself one question. What if practising her letters was the best part of her day?</p></div>`)}
-
-    ${block("What made it hard", "My player <em>is 3</em>", `<div class="cards">
-          <div class="card"><div class="t">She can't read</div><div class="s">So no button, menu or instruction can depend on words.</div></div>
-          <div class="card"><div class="t">She won't wait</div><div class="s">One dull moment and she is back to the cartoons.</div></div>
-          <div class="card"><div class="t">She will get it wrong</div><div class="s">And one sad sound could be enough to make her stop.</div></div>
-          <div class="card"><div class="t">Her family must trust it</div><div class="s">No ads, no strangers, nothing they would regret.</div></div></div>`)}
-
-    <section class="wrap block" id="cs-design">
-      <div class="rv" style="max-width:760px"><span class="lbl">The story</span><h2>From a wrong first try to <em>a whole galaxy</em></h2></div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">The first tries</span><h3>I got it wrong. Twice.</h3>
-          ${anns(["The first one felt like a test. It asked a question and moved on, so there was no reason to come back tomorrow.", "The second one shouted. Heavy text and bright purple fought with the learning.", "But one thing was worth keeping. The rocket."])}</div>
-        ${shots([{ src: IMG.rpTry1, w: 600, h: 1217, alt: "The first version, a dark purple map with planets", cap: "It felt like a test." }, { src: IMG.rpTry2, w: 600, h: 1217, alt: "The second version, bright purple with a rocket and heavy text", cap: "It shouted." }], 1)}
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">The idea</span><h3>Then I asked what a rocket needs. Fuel.</h3>
-          <p>Every letter she finds and every sum she solves fills the tank. A full tank takes her to a new world. She isn't doing homework. She is flying a rocket.</p></div>
-        ${shots([rpPhone("rpLaunch", "The launch pad with the rocket and its fuel tank more than half full", "The tank fills up."), rpPhone("rpGalaxy", "The galaxy map with three worlds", "She flies somewhere new."), rpPhone("rpTreasure", "An open treasure chest and the words Level complete", "She opens the treasure.")], "trio")}
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">Then it grew</span><h3>One game became a galaxy</h3>
-          <p>148 screens, 12 ways to play and three worlds to unlock. Six of the games come back later with a harder level, so there are 18 cards on her home screen, sorted from easy to hard.</p></div>
-        ${wide("rpWall", 700, "A wall of dozens of Rocket Pals screens")}
-        <div class="cards" style="margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">${[["Colour your galaxy", "69 pictures to paint"], ["Say it with me", "Sounds first, then real words"], ["Letters", "Trace all of A to Z"], ["Numbers", "Trace 1 to 20"], ["Count", "Every coin counts out loud"], ["Find the pal", "Look closely, find the match"], ["Asteroid Catch", "Fly to the right letter"], ["Star Builder", "Finish the word"], ["Fuel Pump Maths", "Add coins to fill the tank"], ["Meteor Blaster", "Solve it and watch it burst"], ["Shadow Match", "Whose shadow is this?"], ["Meteor Match", "Find the hidden twins"]].map(([a, b]) => `<div class="card"><div class="t">${a}</div><div class="s">${b}</div></div>`).join('')}</div>
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">Colour your galaxy</span><h3>69 pictures. Any colour she likes.</h3>
-          <p>Animals, rockets, every letter and her numbers too. If she wants a green cat, she gets a green cat.</p></div>
-        ${wide("rpPaints", 708, "Rows of colourful painting pages: an owl, a castle, a boat, letters and numbers")}
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">Beyond games</span><h3>Not everything has to be a game</h3>
-          <p>Her finger learns a letter by following the yellow dot. Then her pal says B, her pal says A, the letters slide together, and she says it out loud: BA.</p></div>
-        ${shots([rpPhone("rpTrace", "Tracing the number four, one stroke at a time", "Trace."), rpPhone("rpSay", "The letters B and A joined into the sound BA", "Say."), rpPhone("rpPaint", "A colouring page with a painted rocket", "Paint.")], "trio")}
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">Making it easy</span><h3>She can play without reading a word</h3>
-          ${anns(["It talks to her. 204 recorded lines in one warm voice tell her what to do, once, and cheer when she does it.", "One move at a time. The whole rocket follows her finger, so it is easy for small hands.", "Mistakes are safe. No red cross, no timer and no lost stars. She just tries again.", "She is never lost. Back always goes back one step."])}</div>
-        <div class="shots rv"><figure class="shot" style="flex:1 1 0"><video controls playsinline preload="none" poster="/img/rocket-pals/gameplay-poster.webp" width="1280" height="720" style="width:100%;height:auto;display:block;border-radius:14px" aria-label="A video of Rocket Pals being played"><source src="/img/rocket-pals/gameplay.mp4" type="video/mp4"></video><figcaption>Turn the sound on to hear her guide. Voice made with ElevenLabs (elevenlabs.io).</figcaption></figure></div>
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">The prototype</span><h3>Then it moved</h3>
-          <p>I connected the whole journey in Figma, with 740 places to tap across 148 screens.</p></div>
-        ${wide("rpProto", 1180, "Seven Rocket Pals screens joined by lines that show where each tap leads")}
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">Making it real</span><h3>But you can't hand a prototype to a 3-year-old</h3>
-          <p>So I made it real. It runs on a phone, a tablet or a laptop, it can be added to the home screen like any app, and it keeps working with no internet.</p></div>
-        ${wide("rpDevices", 680, "Rocket Pals on a laptop, a tablet and a phone")}
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">The turning point</span><h3>Then my niece played it</h3>
-          ${anns(["My game asked her to tap. She loved to drag.", "So I changed how the whole game moves. Now she holds the rocket under her finger and flies it to the right answer herself.", "Tapping still works. But the rocket is in her hand now."])}</div>
-        ${shots([rpPhone("rpDrag", "A child drags the rocket to the meteor that makes three", "She flies it there."), rpPhone("rpBurst", "The meteor bursts and shows two plus one makes three", "It bursts.")], 1)}
-      </div>
-      <div class="cs-sec">
-        <div class="cs-copy rv"><span class="lbl">The grown-ups</span><h3>She flies the rocket. They hold the keys.</h3>
-          ${anns(["No child can play until a parent or guardian says yes and sets a PIN.", "They choose the daily limit, hide a game that is too hard for now, and see what she practised.", "No ads, no chat, no strangers, and everything stays on the device."])}</div>
-        ${shots([rpPhone("rpGrown", "The page where a parent or guardian agrees that a child can play", "They say yes first."), rpPhone("rpParent", "The Parent zone with time played, stars and skills this week", "They see what she is learning.")], 1)}
-      </div>
+  <article class="rp ink" data-noreveal>
+    <section class="cover sky0">${rpStars(60)}
+      <h1><span>ROCKET</span> <span>PALS</span></h1>
+      <div class="pl p1 fl">${rpArt('planet-letter-land', 480, 490)}</div><div class="pl p2 fl b">${rpArt('planet-number-nebula', 480, 465)}</div><div class="pl p3 fl c">${rpArt('planet-science-moon', 360, 417)}</div>
+      <div class="kids"><img src="${RPI}art/explorers-back-to-back.webp" width="609" height="900" alt="Two young explorers in space suits, standing back to back"></div>
+      <div class="tag"><p>How one Christmas holiday turned into a galaxy.</p></div>
+      <div class="play"><a class="go" href="${url}" target="_blank" rel="noopener">Play the game</a></div>
     </section>
 
-    ${block("What changed", "I kept playing it, so <em>I kept changing it</em>", `<div class="cards">${[["One warm voice", "It used to be the phone's own robot voice, and I hated it. Now every line is recorded."], ["One home for everyone", "I first split the games by age. Now everything is in one place, from easy to hard."], ["Said once", "Hearing the same instruction and the same praise every round wore thin. Now the voice explains once, and the praise changes."], ["Meteors that wait", "They used to rush past. Now they wait for her, then burst."]].map(([a, b]) => `<div class="card"><div class="t">${a}</div><div class="s">${b}</div></div>`).join('')}</div>`)}
+    <section class="sky1"><div class="w">
+      <h2 class="rv">School closed.<br>The TV didn't.</h2>
+      <p class="rv">My niece is 3 and just learning her letters. I could already see her holiday: weeks of cartoons, and everything she had learnt slowly fading away.</p>
+      <div class="fade" aria-hidden="true">${[['A', '#ffc83d', 1, 0], ['B', '#3fd9a0', .8, 6], ['C', '#ff9a3d', .56, -4], ['1', '#ff6b6b', .36, 10], ['2', '#8fb4e8', .22, 18], ['3', '#8fb4e8', .1, 28]].map(([l, c, o, y]) => `<b style="color:${c};opacity:${o};transform:translateY(${y}%)">${l}</b>`).join('')}</div>
+    </div></section>
 
-    ${block("My role", "What <em>I owned</em>", `<div class="prose"><p>${esc(d.roleText)}</p></div>`)}
+    <section class="say sky2">${rpStars(34, 11)}<div class="w">
+      <div class="two l"><div><h2 class="rv">She could say it. She couldn't always find it.</h2>
+        <p class="rv">Sometimes she says a letter perfectly. Then she sees it on its own, and she can't tell me which one it is. Saying a letter and knowing a letter are two different things.</p></div>
+        <div class="girl"><span class="bub">A, B, C!</span>${rpArt('explorer-girl', 283, 505)}</div></div>
+      <div class="rocks rv" role="img" aria-label="Five asteroids with the letters H, Y, A, V and N">${rpRock(1, 'H') + rpRock(2, 'Y') + rpRock(4, 'A') + rpRock(3, 'V') + rpRock(1, 'N')}</div>
+    </div></section>
 
-    ${block("Your turn", "Hand it to <em>a child you love</em>", `<div class="prose"><p class="pull">I wanted to save one little girl's holiday from the TV. Now there is a whole galaxy, and any child can fly in it.</p></div><div class="btns two" style="margin-top:26px"><a class="btn btn-y" href="${d.url}" target="_blank" rel="noopener">Play Rocket Pals</a></div>`)}
+    <section class="ask sun lt"><div class="disc"></div><div class="w"><h2 class="rv">So I gave every letter four ways to stick.</h2>
+      <p class="rv">She hears it. She finds it. She writes it. She says it. And she does it all while flying a rocket.</p></div>
+      <div class="rk">${rpArt('rocket-coral', 490, 600, 'fl')}</div></section>
 
-    ${nextLink('portfolio')}
-  </article>`;
+    <section class="cor lt"><div class="w two">
+      <div><h2 class="rv">First, she hears it</h2><p class="rv">One warm voice says the letter. Not a robot, and never a sentence she has to read.</p><p class="hint">Tap the A</p></div>
+      <div class="hear" id="rpHear"><i></i><i></i><i></i><button type="button" aria-label="Hear the letter A">A</button></div>
+    </div></section>
+
+    <section class="sky1">${rpStars(30, 23)}<div class="w">
+      <h2 class="rv">Then she finds it</h2>
+      <p class="rv">This is the part that was hard for her. The A is hiding among other letters, so she has to look, choose, and fly there herself.</p>
+      <div class="sky" id="rpSky">${[[1, 'H', 7, 10], [2, 'Y', 40, 5], [4, 'A', 73, 14], [3, 'V', 15, 54]].map(([n, l, x, y]) => `<button type="button" class="rock" data-l="${l}" style="left:${x}%;top:${y}%" aria-label="Fly to the letter ${l}">${rpArt('asteroid-' + n, 360, 353)}<b>${l}</b></button>`).join('')}
+        ${[[-260, -160], [180, -190], [260, 90], [-190, 210], [30, 270]].map(([x, y]) => `<div class="bit" style="--x:${x}%;--y:${y}%">${rpArt('star-coin', 240, 253)}</div>`).join('')}
+        <div class="ship home">${rpArt('rocket-coral', 490, 600)}</div></div>
+      <p class="hint" id="rpSkyHint" aria-live="polite">Your turn. Drag the rocket to the A.</p>
+    </div></section>
+
+    <section class="mint lt"><div class="w two flip">
+      <div><h2 class="rv">Then she writes it</h2><p class="rv">Her finger follows the dot and the letter fills up behind it. Writing it again and again helps her remember the shape, and gets her hand ready for a real pencil.</p><p class="hint" id="rpInkHint" aria-live="polite">Your turn. Drag the yellow dot.</p></div>
+      <div class="slate"><svg id="rpInk" viewBox="0 0 260 300" role="img" aria-label="The letter A to trace">
+        ${RPA.map(([a, b]) => `<path d="M${a}L${b}" stroke="#dfe8f6" stroke-width="44" stroke-linecap="round"/>`).join('')}
+        ${RPA.map(([a, b]) => `<path d="M${a}L${b}" stroke="#8fb4e8" stroke-width="3" stroke-dasharray="1 11" stroke-linecap="round"/>`).join('')}
+        ${RPA.map(([a]) => `<path class="fill" d="M${a}L${a}" stroke="#3fd9a0" stroke-width="44" stroke-linecap="round" opacity="0"/>`).join('')}
+        <g class="dot" transform="translate(130 24)"><circle r="40" fill="transparent"/><circle r="19" fill="#ffc83d" stroke="#0e2a4d" stroke-width="4"/></g></svg></div>
+    </div></section>
+
+    <section class="sky2">${rpStars(30, 31)}<div class="w two">
+      <div><h2 class="rv">Then she says it</h2><p class="rv">Her pal says B. Her pal says A. The letters slide together and she says it out loud with them.</p>
+        <div class="ba" id="rpBa"><button type="button" data-v="name-b" style="color:#ffc83d" aria-label="Hear B">B</button><button type="button" data-v="name-a" style="color:#8fb4e8" aria-label="Hear A">A</button><svg viewBox="0 0 24 24" fill="none" stroke="#3fd9a0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg><button type="button" data-v="sound-ba" style="color:#ffc83d" aria-label="Hear BA">BA</button></div><p class="hint">Tap to hear them</p></div>
+      <div class="fl" style="max-width:460px;margin:0 auto;width:80%">${rpArt('pal-zip', 500, 600)}</div>
+    </div></section>
+
+    <section class="sun lt"><div class="w two l">
+      <div><h2 class="rv">And one day, she spots it in a word</h2><p class="rv">The same A she heard, found and wrote is now sitting in the middle of CAT. That is the moment a letter stops being a shape and starts being reading.</p>
+        <div class="cat" id="rpCat"><button type="button" data-v="name-c" aria-label="Hear C">C</button><button type="button" class="a" data-v="name-a" aria-label="Hear A">A</button><button type="button" data-v="name-t" aria-label="Hear T">T</button></div><p class="hint">Tap each letter</p></div>
+      <div class="duo">${rpPh('saycat', 'A lesson with a painted cat and the word CAT') + rpPh('star', 'A game where a child drags the missing letter into the word ROCK')}</div>
+    </div></section>
+
+    <section class="org lt"><div class="w"><h2 class="md rv">Nobody learns a letter in one go. So I gave her a reason to come back.</h2></div>
+      <div class="w w2"><div class="big" style="margin-top:4vw">FUEL</div><p>Every letter fills her tank. A full tank flies her to a new world.</p>
+      <div class="row4">${[['dragletter', 'She finds the letter'], ['launch', 'The tank fills up'], ['galaxy', 'She flies somewhere new'], ['level', 'She opens the treasure']].map(([n, t]) => `<div class="rv">${rpPh(n, t)}<h3>${t}</h3></div>`).join('')}</div></div>
+      <div class="can">${rpArt('fuel-can', 353, 500)}</div></section>
+
+    <section class="cap sky4">${rpStars(40, 41)}<div class="w"><h2 class="rv">And she is the captain</h2><p class="rv">She picks an explorer and gives it her own name. I never named them, because the story is about her.</p></div>
+      <div class="cast">${[['pal-iko', 400, 577, 13], ['pal-zip', 500, 600, 16], ['explorer-girl', 283, 505, 28], ['explorer-boy', 283, 490, 28], ['pal-nova', 420, 498, 16]].map(([n, w, h, p]) => `<img src="${RPI}art/${n}.webp" width="${w}" height="${h}" alt="" loading="lazy" class="k${p}">`).join('')}</div><div class="hill"></div></section>
+
+    <section class="grow sky1"><div class="wall"><img src="${RPI}s-wall.webp" width="2000" height="1429" alt="A wall of Rocket Pals screens" loading="lazy"></div><div class="w">
+      <h2 class="rv">One game became a galaxy</h2>
+      <div class="nums"><div><b>148</b><p>screens designed</p></div><div><b>12</b><p>ways to play and learn</p></div><div><b>3</b><p>worlds to unlock</p></div></div></div></section>
+
+    <section class="paint mint lt"><div class="w hd"><h2 class="rv">69 pictures. Any colour she likes.</h2><p class="rv">Her letters and numbers are hiding in here too. If she wants a green cat, she gets a green cat.</p></div>
+      <img class="pics" src="${RPI}paintings.webp" width="1400" height="708" alt="Rows of painting pages: an owl, a castle, a boat, letters and numbers" loading="lazy"></section>
+
+    <section class="cor lt"><div class="w two l"><div><h2 class="rv">Then my niece played it</h2><p class="rv">My game asked her to tap. She loved to drag.</p><p class="rv" style="margin-top:20px">So I changed how the whole game moves. Now the rocket is in her hand.</p></div>
+      <div style="max-width:400px;width:100%;margin:0 auto">${rpPh('dragmeteor', 'A rocket being dragged to the meteor that makes three')}</div></div></section>
+
+    <section class="sun lt"><div class="w"><h2 class="rv">She can play without reading a word</h2><p class="rv">A voice guides her, once. She does one thing at a time. If she gets it wrong, the rocket just flies home and she tries again.</p>
+      <video controls playsinline preload="none" poster="${RPI}gameplay-poster.webp" width="1280" height="720" aria-label="A video of Rocket Pals being played"><source src="${RPI}gameplay.mp4" type="video/mp4"></video></div></section>
+
+    <section class="sky4"><div class="w"><h2 class="rv">I made every screen tappable first</h2><p class="rv">740 places to tap in Figma, so I could walk through the whole game the way she would.</p>
+      <!--rp-proto--><img class="frame" src="${RPI}prototype.webp" width="1400" height="1180" alt="Rocket Pals screens joined by lines that show where each tap leads" loading="lazy"><!--/rp-proto--></div></section>
+
+    <section class="real sky3">${rpStars(34, 53)}<div class="w"><h2 class="rv">But you can't hand a prototype to a 3-year-old</h2><p class="rv">So I built it with AI. It opens on a tablet, a phone or a laptop, even with no internet.</p></div>
+      <div class="stand"><div class="lap"><div class="lid"><img src="${RPI}s-laptop.webp" width="1680" height="1050" alt="Rocket Pals on a laptop" loading="lazy"></div><div class="base"></div></div><div class="tab"><img src="${RPI}s-tablet.webp" width="900" height="1295" alt="Choosing a picture to paint on a tablet" loading="lazy"></div>${rpPh('burst', 'A meteor bursting on a phone')}</div><div class="floor"></div></section>
+
+    <section class="sky4"><div class="w"><h2 class="rv">She flies the rocket. They hold the keys.</h2>
+      <div class="row3">${[['agree', 'A grown-up says yes first'], ['parent', 'They see what she is learning'], ['gameslist', 'They choose the games']].map(([n, t]) => `<div><div class="crop">${rpPh(n, t)}</div><h3>${t}</h3></div>`).join('')}</div></div></section>
+
+    <section class="turn sun lt"><div class="w two l"><div class="copy"><h2 class="rv">Hand it to a child you love</h2><p class="rv">It is live and free. No ads, no accounts, no strangers.</p>
+      <div class="qr"><img src="${RPI}qr.svg" width="160" height="160" alt="A code that opens Rocket Pals on a phone"></div><a class="go" href="${url}" target="_blank" rel="noopener">Play Rocket Pals</a></div>
+      ${rpArt('explorer-girl', 283, 505, 'girl2')}</div></section>
+
+    <section class="end sky1">${rpStars(60, 61)}<div class="w"><h2 class="md rv">I wanted to save one little girl's holiday from the TV</h2><p class="y rv">Now there is a whole galaxy, and any child can fly in it.</p>
+      ${rpArt('rocket-coral', 490, 600)}
+      <p class="sm">Designed by me in Figma, built with AI.<br>Voice made with ElevenLabs, elevenlabs.io</p></div></section>
+  </article>
+  ${nextLink('portfolio')}`;
+}
+/* The little pieces of the game that people can try on the page */
+function rpWire(){
+  const $ = s => main.querySelector(s);
+  if (!$('.rp')) return;
+  const au = new Audio(); let q = 0;
+  const say = (...names) => { const me = ++q; const next = () => { if (me !== q || !names.length || !main.querySelector('.rp')) return; au.src = RPI + 'voice/' + names.shift() + '.mp3'; au.onended = next; au.play().catch(() => {}); }; next(); };
+  const pulse = (el, t = 450) => { el.classList.remove('on'); void el.offsetWidth; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), t); };
+  $('#rpHear button').onclick = () => { pulse($('#rpHear'), 2000); say('letter-a', 'trace-a'); };
+  main.querySelectorAll('#rpBa button,#rpCat button').forEach(b => b.onclick = () => { pulse(b); b.dataset.v === 'name-t' ? say('name-t', 'word-cat') : say(b.dataset.v); });
+  /* find it */
+  const sky = $('#rpSky'), ship = sky.querySelector('.ship'), hint = $('#rpSkyHint'), rocks = [...sky.querySelectorAll('.rock')];
+  let from = null, busy = false;
+  const mid = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+  const home = () => { ship.classList.add('home'); ship.style.translate = '0px 0px'; };
+  const land = rock => {
+    if (busy) return;
+    if (rock.dataset.l !== 'A'){ hint.textContent = `That one is ${rock.dataset.l}. Look for the A.`; setTimeout(home, 250); return; }
+    busy = true; rock.classList.add('gone'); hint.textContent = 'You found it!'; say('letter-a', 'got-it');
+    const s = sky.getBoundingClientRect(), [x, y] = mid(rock);
+    sky.querySelectorAll('.bit').forEach(b => { b.style.left = (x - s.left - b.offsetWidth / 2) + 'px'; b.style.top = (y - s.top - b.offsetHeight / 2) + 'px'; pulse(b, 1300); });
+    setTimeout(home, 700); setTimeout(() => { rock.classList.remove('gone'); hint.textContent = 'Again? Drag the rocket to the A.'; busy = false; }, 2600);
+  };
+  ship.onpointerdown = e => { if (busy) return; e.preventDefault(); ship.setPointerCapture(e.pointerId); ship.classList.remove('home'); from = [e.clientX, e.clientY]; };
+  ship.onpointermove = e => { if (from) ship.style.translate = `${e.clientX - from[0]}px ${e.clientY - from[1]}px`; };
+  ship.onpointerup = ship.onpointercancel = () => { if (!from) return; from = null; const [x, y] = mid(ship); const hit = rocks.map(r => [r, Math.hypot(mid(r)[0] - x, mid(r)[1] - y), r.offsetWidth]).sort((a, b) => a[1] - b[1])[0]; hit[1] < hit[2] * .8 ? land(hit[0]) : home(); };
+  rocks.forEach(r => r.onclick = () => { if (busy) return; const a = mid(r), [x, y] = [ship.offsetLeft + ship.offsetWidth / 2, ship.offsetTop + ship.offsetHeight / 2], s = sky.getBoundingClientRect(); ship.classList.add('home'); ship.style.translate = `${a[0] - s.left - x}px ${a[1] - s.top - y}px`; setTimeout(() => land(r), reduce ? 0 : 650); });
+  /* write it */
+  const ink = $('#rpInk'), dot = ink.querySelector('.dot'), fills = [...ink.querySelectorAll('.fill')], ih = $('#rpInkHint');
+  let st = 0, t = 0, drag = false;
+  const put = () => { const [a, b] = RPA[Math.min(st, 2)], p = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]; dot.setAttribute('transform', `translate(${p})`); if (st < 3 && t > 0){ fills[st].setAttribute('d', `M${a}L${p}`); fills[st].setAttribute('opacity', 1); } };
+  dot.onpointerdown = e => { e.preventDefault(); if (st > 2) return; drag = true; dot.setPointerCapture(e.pointerId); };
+  dot.onpointermove = e => {
+    if (!drag || st > 2) return;
+    const m = ink.getScreenCTM().inverse(), p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m), [a, b] = RPA[st], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy);
+    const k = ((p.x - a[0]) * dx + (p.y - a[1]) * dy) / (L * L), off = Math.abs((p.x - a[0]) * dy - (p.y - a[1]) * dx) / L;
+    if (off > 60 || k < t || k - t > .45) return;
+    t = Math.min(1, k); put();
+    if (t > .94){ t = 1; put(); st++; t = 0; drag = false; if (st < 3) put(); else { dot.style.display = 'none'; ih.textContent = 'You wrote an A!'; say('letter-a', 'brilliant'); setTimeout(() => { st = 0; t = 0; fills.forEach(f => f.setAttribute('opacity', 0)); dot.style.display = ''; put(); ih.textContent = 'Again? Drag the yellow dot.'; }, 3600); } }
+  };
+  dot.onpointerup = dot.onpointercancel = () => { drag = false; };
 }
 
 function csPortfolio(){
@@ -1951,6 +2151,7 @@ document.getElementById('navBack').addEventListener('click', () => {
 var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let io;
 function wire(){
+  rpWire();
   if (io) io.disconnect();
   const els = main.querySelectorAll('.rv');
   if (reduce || !('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
