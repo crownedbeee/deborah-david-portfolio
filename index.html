@@ -1221,6 +1221,10 @@ html.hero-go .hero2 .btns{animation:hgUp .85s var(--ease) .85s both;}
   .rp .row4{grid-template-columns:repeat(4,1fr);} .rp .ask .rk{width:44%;} .rp .org .can{width:30%;}
   .rp .sky{aspect-ratio:16/10;} .rp .sky .rock{width:22%;} .rp .sky .rock b{font-size:9vw;} .rp .sky .ship{width:15%;margin:-9% 0 0 -7.5%;}
 }
+.rp .hire .txt{max-width:72%;} .rp .hire h2{max-width:none;white-space:nowrap;font-size:min(8.6vw,56px);} @media (min-width:860px){.rp .hire h2{font-size:clamp(48px,6vw,88px);}} .rp .hire .hrk{position:absolute;right:clamp(24px,6.3vw,88px);top:0;width:24%;rotate:24deg;} .rp .hire .hrk img{width:100%;} .rp .hire .go{margin-top:36px;}
+.rp .rsoc{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,24px);margin-top:clamp(40px,6vw,88px);} .rp .rsoc a{background:var(--dk);color:#fff;border-radius:20px!important;padding:clamp(20px,2.4vw,32px);transition:transform .2s;} .rp .rsoc span{display:block;color:#8fb4e8;font-weight:700;font-size:16px;} .rp .rsoc b{display:block;margin-top:4px;font-weight:800;font-size:clamp(18px,2vw,28px);line-height:1.3;}
+@media (hover:hover){.rp .rsoc a:hover{transform:translateY(-4px);}}
+@media (max-width:859px){.rp .hire .txt{max-width:none;} .rp .hire .hrk{position:relative;right:auto;width:44%;margin:24px auto 8px;} .rp .rsoc{grid-template-columns:1fr;}}
 /* /rp-css */
 </style>
 <style>/* hi, I'm in black on honey */
@@ -1959,6 +1963,10 @@ function csRocketPals(){
     <section class="end sky1">${rpStars(60, 61)}<div class="w"><h2 class="md rv">I wanted to save one little girl's holiday from the TV</h2><p class="y rv">Now there is a whole galaxy, and any child can fly in it.</p>
       ${rpArt('rocket-coral', 490, 600)}
       <p class="sm">Designed by me in Figma, built with AI.<br>Voice made with ElevenLabs, elevenlabs.io</p></div></section>
+    <section class="hire mint lt"><div class="w"><div class="txt"><h2 class="rv">Have an idea?<br>Let's make it real.</h2><p class="rv">I design apps, websites and games that people understand, then I bring them to life with AI.</p></div>
+      <div class="hrk">${rpArt('rocket-coral', 490, 600, 'fl')}</div>
+      <a class="go" href="/contact">Say hello</a>
+      <div class="rsoc">${[['Instagram', '@crowned_beee', 'https://www.instagram.com/crowned_beee/'], ['TikTok', '@less.is.bee', 'https://www.tiktok.com/@less.is.bee'], ['LinkedIn', 'deborah-david-c', 'https://www.linkedin.com/in/deborah-david-c']].map(([a, b, u]) => `<a href="${u}" target="_blank" rel="noopener"><span>${a}</span><b>${b}</b></a>`).join('')}</div></div></section>
   </article>
   ${nextLink('humstage')}`;
 }
