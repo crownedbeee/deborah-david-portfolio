@@ -43,7 +43,10 @@ ul{list-style:none;}
 .say{margin:20px 0 24px;text-align:center;font-weight:500;font-size:min(18px,4.6vw);line-height:1.35;}
 .say b{font-weight:700;}
 .list{display:grid;gap:12px;}
-.list + .list{margin-top:32px;}
+.icons{display:flex;justify-content:center;gap:12px;margin-top:32px;}
+.icons a{display:grid;place-items:center;width:52px;height:52px;transition:color .2s;}
+.icons svg{width:28px;height:28px;}
+@media (hover:hover){.icons a:hover{color:var(--cream);}}
 .list a{display:flex;align-items:center;justify-content:center;height:56px;background:var(--ink);color:var(--cream);font-weight:700;font-size:16px;transition:background-color .2s,color .2s;}
 @media (hover:hover){.list a:hover{background:var(--cream);color:var(--ink);}}
 .list a:active{background:var(--cream);color:var(--ink);}
@@ -113,20 +116,19 @@ ul{list-style:none;}
   <img class="photo" src="/img/links/deborah.webp" width="900" height="1172" alt="Deborah David sitting on the floor, smiling, in pink glasses and a cream two-piece" fetchpriority="high">
   <p class="say">I make digital products <b>make sense.</b></p>
   <ul class="list">
+    <li><a href="/">My portfolio</a></li>
     <li><a href="https://www.youtube.com/channel/UCdiC0egokhIIXWeSqwzv1xw">YouTube</a></li>
     <li><a href="/heroes">Free hero sections</a></li>
-    <li><a href="https://rocket-pals.vercel.app/">Rocket Pals</a></li>
-    <li><a href="https://humstage.app/">HumStage</a></li>
     <li><a href="https://tataslustre.com/">Tatas Lustre</a></li>
-    <li><a href="/work">My design work</a></li>
-    <li><a href="/contact">Say hello</a></li>
+    <li><a href="https://humstage.app/">HumStage</a></li>
+    <li><a href="https://rocket-pals.vercel.app/">Rocket Pals</a></li>
   </ul>
-  <ul class="list" aria-label="Follow me">
-    <li><a href="https://www.instagram.com/crowned_beee/">Instagram</a></li>
-    <li><a href="https://www.tiktok.com/@less.is.bee">TikTok</a></li>
-    <li><a href="https://x.com/crowned_beee">X</a></li>
-    <li><a href="https://www.linkedin.com/in/deborah-david-c">LinkedIn</a></li>
-    <li><a href="https://www.behance.net/gallery/260668907/Rocket-Pals-how-one-Christmas-turned-into-a-galaxy">Behance</a></li>
+  <ul class="icons" aria-label="Follow me">
+    <li><a href="https://www.instagram.com/crowned_beee/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></li>
+    <li><a href="https://www.tiktok.com/@less.is.bee" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3.6v13.4a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V9.1a6.4 6.4 0 1 0 5.5 6.3V8.6a8 8 0 0 0 4.5 1.4V6.4a4.5 4.5 0 0 1-4.5-4.4z"/></svg></a></li>
+    <li><a href="https://x.com/crowned_beee" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.2 2.3h3.3l-7.2 8.2 8.5 11.2h-6.7l-5.2-6.8-6 6.8H1.7l7.7-8.8L1.3 2.3h6.8l4.7 6.2zm-1.2 17.4h1.8L7.1 4.1h-2z"/></svg></a></li>
+    <li><a href="https://www.linkedin.com/in/deborah-david-c" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 8.8h4V21H3zM5 3a2.2 2.2 0 1 1 0 4.4A2.2 2.2 0 0 1 5 3zM9.5 8.8h3.8v1.7c.6-1 1.9-2 3.8-2 4 0 4.7 2.6 4.7 6V21h-4v-5.8c0-1.4 0-3.2-1.9-3.2s-2.4 1.5-2.4 3.1V21h-4z"/></svg></a></li>
+    <li><a href="https://www.behance.net/gallery/260668907/Rocket-Pals-how-one-Christmas-turned-into-a-galaxy" aria-label="Behance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M2 5h5a3 3 0 0 1 0 6.5H2zM2 11.500h5.500a3.500 3.500 0 0 1 0 7H2zM14 14h8c0-3-1.500-5-4-5s-4 2-4 5 1.500 5 4 5c1.800 0 3-.8 3.600-2M15 5.500h6"/></svg></a></li>
   </ul>
 </main>
 <footer class="foot">
